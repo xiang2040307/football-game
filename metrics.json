@@ -1,0 +1,1065 @@
+{
+  "protocol": {
+    "train_end": "2021-01-01",
+    "dev_end": "2023-01-01",
+    "first_holdout_end": "2025-01-01",
+    "end_exclusive": "2026-09-28",
+    "fit_count": 17494,
+    "missing_price_excluded": 1370,
+    "primary_model": "form_shrunk",
+    "edge_after_slippage": 0.02,
+    "slippage_on_profit_part_per_leg": 0.02,
+    "source_sha256": "562758674b746ac616b35c20e9d1ac328c3657b06db34fdf11a09d256377284a"
+  },
+  "panels": {
+    "development": {
+      "n": 3170,
+      "dates": [
+        "2021-01-02",
+        "2022-12-31"
+      ],
+      "official_ids": 113,
+      "known_slates": 113,
+      "logloss": {
+        "market": 0.9802998808872502,
+        "calibrated": 0.9799898214883203,
+        "form_full": 0.980600600669517,
+        "form_shrunk": 0.9802920753393739,
+        "rolling_full": 0.9810781779362818,
+        "rolling_shrunk": 0.9804458588479303
+      },
+      "strategies": {
+        "all_market_favorites": {
+          "single": {
+            "n": 3170,
+            "wins": 1686,
+            "net": -367.1038,
+            "roi": -0.11580561514195582,
+            "ci": [
+              -0.15073528622941126,
+              -0.08216385819320443
+            ],
+            "max_drawdown": 372.2224000000001,
+            "groups": 27
+          },
+          "double": {
+            "n": 467,
+            "wins": 190,
+            "net": -91.2787006,
+            "roi": -0.19545760299785866,
+            "ci": [
+              -0.29377483561760515,
+              -0.09969348232447404
+            ],
+            "max_drawdown": 102.12641923999999,
+            "groups": 27
+          }
+        },
+        "market_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "calibrated_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_full_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_0pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_5pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_10pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "rolling_form_full_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "rolling_form_shrunk_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "forced_model_best_in_range": {
+          "single": {
+            "n": 2872,
+            "wins": 1256,
+            "net": -325.585,
+            "roi": -0.11336525069637882,
+            "ci": [
+              -0.157214841097102,
+              -0.06340292865104144
+            ],
+            "max_drawdown": 331.66380000000026,
+            "groups": 27
+          },
+          "double": {
+            "n": 414,
+            "wins": 96,
+            "net": -53.87446699999999,
+            "roi": -0.13013156280193233,
+            "ci": [
+              -0.2712693788741788,
+              -0.002548798078004437
+            ],
+            "max_drawdown": 63.224745599999984,
+            "groups": 27
+          }
+        },
+        "forced_model_at_archive_quote": {
+          "single": {
+            "n": 2902,
+            "wins": 1222,
+            "net": -303.75,
+            "roi": -0.10466919365954513,
+            "ci": [
+              -0.14933136466955513,
+              -0.056785910744511774
+            ],
+            "max_drawdown": 319.51,
+            "groups": 27
+          },
+          "double": {
+            "n": 410,
+            "wins": 80,
+            "net": -48.53380000000001,
+            "roi": -0.11837512195121953,
+            "ci": [
+              -0.2760696059832388,
+              0.027925298369410226
+            ],
+            "max_drawdown": 58.0274,
+            "groups": 27
+          }
+        }
+      }
+    },
+    "holdout_2023_24": {
+      "n": 3595,
+      "dates": [
+        "2023-01-01",
+        "2024-12-31"
+      ],
+      "official_ids": 269,
+      "known_slates": 1321,
+      "logloss": {
+        "market": 0.9582731941963293,
+        "calibrated": 0.9566281545764742,
+        "form_full": 0.9568883381042148,
+        "form_shrunk": 0.9574438178021788,
+        "rolling_full": 0.9579684700885263,
+        "rolling_shrunk": 0.9578541510373031
+      },
+      "strategies": {
+        "all_market_favorites": {
+          "single": {
+            "n": 3595,
+            "wins": 1977,
+            "net": -363.33540000000005,
+            "roi": -0.10106687065368569,
+            "ci": [
+              -0.13571120791476993,
+              -0.06830506223777785
+            ],
+            "max_drawdown": 366.36320000000023,
+            "groups": 27
+          },
+          "double": {
+            "n": 491,
+            "wins": 226,
+            "net": -68.42238016000002,
+            "roi": -0.13935311641547865,
+            "ci": [
+              -0.22335168703933103,
+              -0.05866881154591202
+            ],
+            "max_drawdown": 69.66120756000001,
+            "groups": 27
+          }
+        },
+        "market_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "calibrated_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_full_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_0pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_5pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_10pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "rolling_form_full_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "rolling_form_shrunk_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "forced_model_best_in_range": {
+          "single": {
+            "n": 3195,
+            "wins": 1424,
+            "net": -304.822,
+            "roi": -0.09540594679186229,
+            "ci": [
+              -0.12966769767470315,
+              -0.06237635689092012
+            ],
+            "max_drawdown": 305.7318000000003,
+            "groups": 27
+          },
+          "double": {
+            "n": 442,
+            "wins": 98,
+            "net": -69.24001072,
+            "roi": -0.1566516079638009,
+            "ci": [
+              -0.29265789135321396,
+              -0.026983188424533615
+            ],
+            "max_drawdown": 78.73408708000001,
+            "groups": 27
+          }
+        },
+        "forced_model_at_archive_quote": {
+          "single": {
+            "n": 3226,
+            "wins": 1365,
+            "net": -295.56,
+            "roi": -0.09161810291382518,
+            "ci": [
+              -0.12267966005141114,
+              -0.06167909299434736
+            ],
+            "max_drawdown": 301.82999999999987,
+            "groups": 27
+          },
+          "double": {
+            "n": 427,
+            "wins": 90,
+            "net": -36.762499999999996,
+            "roi": -0.08609484777517563,
+            "ci": [
+              -0.21113422414484292,
+              0.04264644146715771
+            ],
+            "max_drawdown": 53.11590000000002,
+            "groups": 27
+          }
+        }
+      }
+    },
+    "holdout_2025_26": {
+      "n": 4049,
+      "dates": [
+        "2025-01-02",
+        "2026-09-27"
+      ],
+      "official_ids": 1110,
+      "known_slates": 4015,
+      "logloss": {
+        "market": 0.9869917822111238,
+        "calibrated": 0.9865148128416998,
+        "form_full": 0.9857113075858626,
+        "form_shrunk": 0.9862123604188415,
+        "rolling_full": 0.9861138206008637,
+        "rolling_shrunk": 0.9862737682550872
+      },
+      "strategies": {
+        "all_market_favorites": {
+          "single": {
+            "n": 4049,
+            "wins": 2100,
+            "net": -535.4577999999999,
+            "roi": -0.13224445542109162,
+            "ci": [
+              -0.1562081943296659,
+              -0.10745611979970184
+            ],
+            "max_drawdown": 536.3871999999998,
+            "groups": 23
+          },
+          "double": {
+            "n": 451,
+            "wins": 197,
+            "net": -81.30931764,
+            "roi": -0.18028673534368073,
+            "ci": [
+              -0.2571252045173106,
+              -0.09964653499599717
+            ],
+            "max_drawdown": 82.11329184000002,
+            "groups": 23
+          }
+        },
+        "market_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "calibrated_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_full_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_0pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_5pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_10pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "rolling_form_full_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "rolling_form_shrunk_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "forced_model_best_in_range": {
+          "single": {
+            "n": 3710,
+            "wins": 1669,
+            "net": -311.7508,
+            "roi": -0.08402986522911052,
+            "ci": [
+              -0.1242461737180622,
+              -0.04695465391701775
+            ],
+            "max_drawdown": 317.4087999999997,
+            "groups": 23
+          },
+          "double": {
+            "n": 415,
+            "wins": 105,
+            "net": -29.93758548000001,
+            "roi": -0.07213876019277111,
+            "ci": [
+              -0.23308072776550598,
+              0.08909720893762088
+            ],
+            "max_drawdown": 37.612578279999994,
+            "groups": 23
+          }
+        },
+        "forced_model_at_archive_quote": {
+          "single": {
+            "n": 3741,
+            "wins": 1603,
+            "net": -302.0,
+            "roi": -0.08072707832130446,
+            "ci": [
+              -0.11862348714448463,
+              -0.04314596336791359
+            ],
+            "max_drawdown": 308.7300000000001,
+            "groups": 23
+          },
+          "double": {
+            "n": 410,
+            "wins": 92,
+            "net": -2.718200000000002,
+            "roi": -0.006629756097560981,
+            "ci": [
+              -0.1560251856984479,
+              0.13577399017857142
+            ],
+            "max_drawdown": 29.7562,
+            "groups": 23
+          }
+        }
+      }
+    },
+    "newer_official_id_only": {
+      "n": 1110,
+      "dates": [
+        "2025-02-16",
+        "2026-09-27"
+      ],
+      "official_ids": 1110,
+      "known_slates": 1110,
+      "logloss": {
+        "market": 1.0067030902508787,
+        "calibrated": 1.0058661514005045,
+        "form_full": 1.0047708123163381,
+        "form_shrunk": 1.0056063492533607,
+        "rolling_full": 1.0051114123338205,
+        "rolling_shrunk": 1.005663139208327
+      },
+      "strategies": {
+        "all_market_favorites": {
+          "single": {
+            "n": 1110,
+            "wins": 545,
+            "net": -169.5994,
+            "roi": -0.15279225225225226,
+            "ci": [
+              -0.20275532078100397,
+              -0.09020227197221385
+            ],
+            "max_drawdown": 173.29359999999994,
+            "groups": 21
+          },
+          "double": {
+            "n": 208,
+            "wins": 77,
+            "net": -32.294574440000005,
+            "roi": -0.15526237711538465,
+            "ci": [
+              -0.3219580796118475,
+              -0.012810388863541081
+            ],
+            "max_drawdown": 36.18368387999999,
+            "groups": 20
+          }
+        },
+        "market_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "calibrated_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_full_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_0pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_5pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "form_shrunk_at_10pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "rolling_form_full_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "rolling_form_shrunk_at_2pct": {
+          "single": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          },
+          "double": {
+            "n": 0,
+            "wins": 0,
+            "net": 0.0,
+            "roi": null,
+            "ci": null,
+            "max_drawdown": 0.0
+          }
+        },
+        "forced_model_best_in_range": {
+          "single": {
+            "n": 1055,
+            "wins": 455,
+            "net": -109.608,
+            "roi": -0.10389383886255925,
+            "ci": [
+              -0.20823355230359944,
+              -0.014595036625082804
+            ],
+            "max_drawdown": 113.79699999999998,
+            "groups": 21
+          },
+          "double": {
+            "n": 177,
+            "wins": 41,
+            "net": -33.24985964,
+            "roi": -0.18785231435028246,
+            "ci": [
+              -0.42851873226694914,
+              0.06401526387391711
+            ],
+            "max_drawdown": 43.18588531999998,
+            "groups": 20
+          }
+        },
+        "forced_model_at_archive_quote": {
+          "single": {
+            "n": 1061,
+            "wins": 439,
+            "net": -91.03,
+            "roi": -0.08579641847313856,
+            "ci": [
+              -0.19862809522498212,
+              0.002300259840574016
+            ],
+            "max_drawdown": 91.35000000000002,
+            "groups": 21
+          },
+          "double": {
+            "n": 170,
+            "wins": 37,
+            "net": -23.340600000000002,
+            "roi": -0.13729764705882355,
+            "ci": [
+              -0.36909939879086423,
+              0.09333180471592675
+            ],
+            "max_drawdown": 34.905699999999996,
+            "groups": 20
+          }
+        }
+      }
+    }
+  },
+  "profit_evidence_gate": {
+    "single": false,
+    "double": false
+  },
+  "execution_verified": false,
+  "limitations": [
+    "Per-leg historical open quotes not an executable common timestamp",
+    "No archived sale flags",
+    "Pair product is a paper settlement convention, not a confirmed real ticket price",
+    "Only source matches with 90-minute scores and complete H/D/A quotes",
+    "Rolling adaptation added after the first run; results on these same panels are diagnostic only",
+    "Official IDs subset overlaps newer holdout"
+  ]
+}
